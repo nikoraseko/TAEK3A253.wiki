@@ -22,3 +22,8 @@ Peruskäyttöjärjestelmä on **Windows 11 Enterprize** koontikäännös `xxxxx`
 
 
 Lisäksi opettajan työasemaan asennetaan Windows-palvelimen etäpääkäyttötyökalut.
+
+```powershell
+$Tiedosto = C:\Users\adm\documents\senttings.cfg
+$Tiedosto | Out-Gridview
+```
