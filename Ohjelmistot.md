@@ -1,6 +1,6 @@
 # Käyttöjärjestelmä
 
-Peruskäyttöjärjestelmä on **Windows 11 Enterprize** koontikäännös `xxxxx`
+Peruskäyttöjärjestelmä on **Windows 11 Enterprize** 24h2 koontikäännös `26100.4946`
 
 # Apuohjelmat
 
